@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Royal Council AbyssalTheKingdom — Struktur pengelola dan jajaran pengurus resmi server." />
+  <title>Team Management — AbyssalTheKingdom</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-transition">
+  <!-- Background Ambience -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-parchment-grain"></div>
+    <div class="bg-royal-glow bg-glow-top"></div>
+    <div class="bg-royal-glow bg-glow-bottom"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand" aria-label="AbyssalTheKingdom Home">
+        <div class="nav-logo-wrap">
+          <img src="assets/logo.png" alt="Logo AbyssalTheKingdom" class="nav-logo" />
+        </div>
+        <span class="nav-title">AbyssalTheKingdom</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">Tentang Server</a></li>
+          <li><a href="store.html" class="nav-link">P2W</a></li>
+          <li><a href="team.html" class="nav-link active">Team Management</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-gold btn-sm join-server-trigger" data-ip="basic-1.mineidhost.com:24755">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <span>Join Server</span>
+          </button>
+        </div>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero Header -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-content reveal">
+          <span class="section-eyebrow">STRUKTUR KERAJAAN</span>
+          <h1 class="page-title">ROYAL COUNCIL</h1>
+          <p class="page-subtitle">
+            Di balik berdirinya sebuah kerajaan, terdapat orang-orang yang menjaga dan membangunnya.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Royal Council Hierarchy -->
+    <section class="section team-section">
+      <div class="container">
+        <!-- Tier 1: Owner & Co-Owner -->
+        <div class="council-tier-label reveal">
+          <span>PIMPINAN TERTINGGI KERAJAAN</span>
+        </div>
+
+        <div class="team-leaders-grid">
+          <!-- 1. OWNER — Azel -->
+          <article class="glass-card team-card team-card-leader reveal">
+            <div class="ornament-corner top-left"></div>
+            <div class="ornament-corner top-right"></div>
+
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#C5A66A" stroke-width="1.5" stroke-dasharray="3 2" />
+                  <path d="M16 42L20 24L27 32L32 21L37 32L44 24L48 42H16Z" stroke="#C5A66A" stroke-width="2" stroke-linejoin="round" fill="rgba(197,166,106,0.12)" />
+                  <line x1="16" y1="46" x2="48" y2="46" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge role-crown">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"></path>
+                  </svg>
+                  <span>OWNER</span>
+                </div>
+                <h2 class="member-name">Azel</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Owner merupakan orang yang mengatur dan bertanggung jawab atas keseluruhan server, termasuk membuat serta mengembangkan server Roleplay dan berbagai sistem di dalamnya.
+            </p>
+          </article>
+
+          <!-- 2. CO-OWNER — Zaxs -->
+          <article class="glass-card team-card team-card-leader reveal">
+            <div class="ornament-corner top-left"></div>
+            <div class="ornament-corner top-right"></div>
+
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#C5A66A" stroke-width="1.5" stroke-dasharray="3 2" />
+                  <path d="M32 16L45 22V33C45 41.5 39.5 48.5 32 51C24.5 48.5 19 41.5 19 33V22L32 16Z" stroke="#C5A66A" stroke-width="2" fill="rgba(197,166,106,0.12)" />
+                  <path d="M26 33L30 37L38 28" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge role-crown">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                  <span>CO-OWNER</span>
+                </div>
+                <h2 class="member-name">Zaxs</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Membantu Owner dalam mengelola server, mengatur para member dalam kegiatan Roleplay, serta membantu memastikan seluruh aktivitas komunitas berjalan dengan baik.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tier 2: Royal Council Staff -->
+        <div class="council-tier-label reveal">
+          <span>DEWAN PENGURUS &amp; PEMBANGUN KERAJAAN</span>
+        </div>
+
+        <div class="team-council-grid">
+          <!-- 3. ADMIN SCRIPT — Ryunosuke -->
+          <article class="glass-card team-card reveal">
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#806B48" stroke-width="1.5" />
+                  <path d="M22 18H40C42.2 18 44 19.8 44 22V44C44 45.1 43.1 46 42 46H22C20.9 46 20 45.1 20 44V20C20 18.9 20.9 18 22 18Z" stroke="#C5A66A" stroke-width="2" fill="rgba(197,166,106,0.08)" />
+                  <line x1="26" y1="26" x2="38" y2="26" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                  <line x1="26" y1="32" x2="38" y2="32" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                  <line x1="26" y1="38" x2="33" y2="38" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                  <span>ADMIN SCRIPT</span>
+                </div>
+                <h2 class="member-name">Ryunosuke</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Bertanggung jawab dalam membuat dan mengembangkan alur cerita atau storyline dalam Roleplay AbyssalTheKingdom agar dunia permainan memiliki cerita yang menarik dan berkelanjutan.
+            </p>
+          </article>
+
+          <!-- 4. PENGURUS SERVER — Dxslidev / videv -->
+          <article class="glass-card team-card reveal">
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#806B48" stroke-width="1.5" />
+                  <rect x="18" y="20" width="28" height="10" rx="2" stroke="#C5A66A" stroke-width="2" fill="rgba(197,166,106,0.08)" />
+                  <rect x="18" y="34" width="28" height="10" rx="2" stroke="#C5A66A" stroke-width="2" fill="rgba(197,166,106,0.08)" />
+                  <circle cx="23" cy="25" r="1.5" fill="#C5A66A" />
+                  <circle cx="23" cy="39" r="1.5" fill="#C5A66A" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                  </svg>
+                  <span>PENGURUS SERVER</span>
+                </div>
+                <h2 class="member-name">Dxslidev / videv</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Merupakan tim yang memiliki akses untuk mengelola hosting server. Jika terdapat masalah teknis atau kendala pada server, pemain dapat menghubungi tim pengurus.
+            </p>
+          </article>
+
+          <!-- 5. BUILDER — miles -->
+          <article class="glass-card team-card reveal">
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#806B48" stroke-width="1.5" />
+                  <path d="M18 44V26L23 26V29H27V26H32V21L36 21V24H40V21H46V44H18Z" stroke="#C5A66A" stroke-width="2" stroke-linejoin="round" fill="rgba(197,166,106,0.08)" />
+                  <path d="M29 44V36C29 34.3 30.3 33 32 33C33.7 33 35 34.3 35 36V44" stroke="#C5A66A" stroke-width="2" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 21h18"></path>
+                    <path d="M5 21V7l8-4v18"></path>
+                    <path d="M19 21V11l-6-4"></path>
+                  </svg>
+                  <span>BUILDER</span>
+                </div>
+                <h2 class="member-name">miles</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Bertanggung jawab membangun berbagai bangunan di dalam server, seperti kerajaan, wilayah, bangunan penting, dan berbagai tempat lainnya yang menjadi bagian dari dunia AbyssalTheKingdom.
+            </p>
+          </article>
+
+          <!-- 6. STAFF — Kai -->
+          <article class="glass-card team-card reveal">
+            <div class="team-card-header">
+              <div class="royal-avatar" aria-hidden="true">
+                <svg class="avatar-crest-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="#806B48" stroke-width="1.5" />
+                  <path d="M22 39C22 34 26.5 31 32 31C37.5 31 42 34 42 39" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="32" cy="24" r="5" stroke="#C5A66A" stroke-width="2" fill="rgba(197,166,106,0.08)" />
+                  <path d="M25 44H39" stroke="#C5A66A" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <div class="team-identity">
+                <div class="role-badge">
+                  <svg class="icon-svg-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <span>STAFF</span>
+                </div>
+                <h2 class="member-name">Kai</h2>
+              </div>
+            </div>
+
+            <p class="member-duty">
+              Bertugas menemani pemain dalam proses interview untuk menentukan penerimaan anggota. Staff juga membantu mengelola grup komunitas serta menangani keributan atau permasalahan antaranggota.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/logo.png" alt="Logo AbyssalTheKingdom" class="footer-logo" />
+          <span class="footer-brand-name">AbyssalTheKingdom</span>
+        </a>
+        <p class="footer-tagline">"A Kingdom Built by Loyalty, Ruled by Power."</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Navigasi</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Tentang Server</a></li>
+          <li><a href="store.html">P2W</a></li>
+          <li><a href="team.html">Team Management</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Alamat Server</h4>
+        <div class="footer-ip-box">
+          <code>basic-1.mineidhost.com:24755</code>
+          <button type="button" class="btn-icon-copy copy-ip-btn" data-ip="basic-1.mineidhost.com:24755" aria-label="Salin IP Server">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Komunitas</h4>
+        <ul class="footer-links">
+          <li><a href="https://discord.gg/XGVKXYxjH" target="_blank" rel="noopener noreferrer">Discord Community</a></li>
+          <li><a href="https://chat.whatsapp.com/EQAQ7m19bwR9Up4Un5LOWn" target="_blank" rel="noopener noreferrer">WhatsApp Community</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> AbyssalTheKingdom. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Join Server Modal -->
+  <div class="modal-backdrop" id="join-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="join-modal-title">
+    <div class="glass-panel modal-card">
+      <button type="button" class="modal-close" id="join-modal-close" aria-label="Tutup Jendela">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-crest">
+        <img src="assets/logo.png" alt="AbyssalTheKingdom" />
+      </div>
+      <h3 class="modal-title" id="join-modal-title">MASUK KE ABYSSALTHEKINGDOM</h3>
+      <p class="modal-desc">Salin alamat IP server di bawah ini untuk terhubung di Minecraft, atau gabung komunitas resmi terlebih dahulu.</p>
+
+      <div class="modal-ip-display">
+        <div class="modal-ip-row">
+          <span class="modal-ip-label">IP Address</span>
+          <code class="modal-ip-value">basic-1.mineidhost.com:24755</code>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-gold copy-ip-btn" data-ip="basic-1.mineidhost.com:24755">
+          <span>COPY SERVER IP</span>
+        </button>
+        <div class="modal-social-row">
+          <a href="https://discord.gg/XGVKXYxjH" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Discord</a>
+          <a href="https://chat.whatsapp.com/EQAQ7m19bwR9Up4Un5LOWn" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
